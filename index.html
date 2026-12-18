@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Explorhadas</title>
+  <meta name="theme-color" content="#6B2F24">
+  <link rel="icon" href="assets/isotipo.svg" type="image/svg+xml">
+  <link rel="preload" href="fuentes/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fuentes/dmsans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fuentes.css">
+  <link rel="stylesheet" href="css/estilos.css?v=5">
+  <script src="js/abrir.js?v=2" defer></script>
+</head>
+<body class="acceso">
+  <div class="acceso__caja" id="acceso" hidden>
+    <img src="assets/isotipo-claro.svg" alt="" width="52" height="52">
+    <h1>Esta página es privada</h1>
+    <p>Escribe la contraseña que te han pasado.</p>
+    <form id="acceso-form">
+      <input id="acceso-clave" type="password" autocomplete="off" placeholder="Contraseña" aria-label="Contraseña">
+      <button class="boton" type="submit">Entrar</button>
+    </form>
+    <p class="acceso__error" id="acceso-error" role="status"></p>
+  </div>
+</body>
+</html>
