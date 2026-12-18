@@ -281,7 +281,6 @@ img.foto-hueco { width: 100%; height: auto; object-fit: cover; }
 }
 
 /* Foto del grupo en la Montaña de Colores: que no se corte el grupo */
-img.encuadre-trekking { object-position: 45% 50%; }
 
 /* Móvil: en «Quién hay detrás», primero el título, luego la foto y luego el texto */
 @media (max-width: 960px) {
