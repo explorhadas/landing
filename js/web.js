@@ -16,7 +16,7 @@
      la para o la reanuda, igual que el botón de pausa. Si la persona pide menos movimiento, no avanza sola. */
   var carrusel = document.getElementById("carrusel");
   var pausa = document.querySelector(".carrusel__pausa");
-  if (carrusel && pausa && window.requestAnimationFrame) {
+  if (carrusel && window.requestAnimationFrame) {
     var originales = Array.prototype.slice.call(carrusel.children);
     originales.forEach(function (li) {
       var copia = li.cloneNode(true);
@@ -37,6 +37,7 @@
       carrusel.style.transform = "translate3d(" + (-x) + "px,0,0)";
     };
     var pintarPausa = function () {
+      if (!pausa) return;
       pausa.textContent = pausado ? "\u25B6" : "\u275A\u275A";
       pausa.setAttribute("aria-label", pausado ? "Reanudar el carrusel" : "Pausar el carrusel");
     };
@@ -66,8 +67,10 @@
     });
     carrusel.addEventListener("pointercancel", soltar);
 
-    pausa.addEventListener("click", function () { pausado = !pausado; pintarPausa(); });
-    pausa.hidden = false;
+    if (pausa) {
+      pausa.addEventListener("click", function () { pausado = !pausado; pintarPausa(); });
+      pausa.hidden = false;
+    }
     pintarPausa();
     colocar();
     requestAnimationFrame(paso);

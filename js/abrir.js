@@ -92,7 +92,7 @@
         document.body.replaceWith(document.importNode(doc.body, true));
         cargarFotos(clave);
         var s = document.createElement("script");
-        s.src = "js/web.js?v=3";
+        s.src = "js/web.js?v=4";
         document.body.appendChild(s);
       });
   }
