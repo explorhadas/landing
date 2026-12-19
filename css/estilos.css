@@ -231,7 +231,7 @@ img.foto-hueco { width: 100%; height: auto; object-fit: cover; }
 .final__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 1rem; }
 
 /* ---------- Pie ---------- */
-.pie { background: var(--siena-oscuro); color: rgba(247, 237, 226, .85); padding: 3rem var(--margen) 6rem; text-align: center; }
+.pie { background: var(--siena-oscuro); color: rgba(247, 237, 226, .85); padding: 3rem var(--margen); text-align: center; }
 .pie__logo { font-size: 1.5rem; margin: 0 auto 1.6rem; }
 .pie__legal { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.8rem; font-size: .9rem; }
 .pie__legal a { text-decoration: none; }
