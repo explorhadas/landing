@@ -305,12 +305,3 @@ img.foto-hueco { width: 100%; height: auto; object-fit: cover; }
 .acceso__caja input { font: inherit; padding: .85rem 1rem; border-radius: 999px; border: 1px solid rgba(247, 237, 226, .4); background: rgba(247, 237, 226, .08); color: var(--crema); text-align: center; }
 .acceso__caja input::placeholder { color: rgba(247, 237, 226, .6); }
 .acceso__error { color: var(--dorada); min-height: 1.4em; margin: .4rem 0 0; }
-
-/* Ordenador: las fotos que van al lado de un texto crecen hasta su altura */
-@media (min-width: 961px) {
-  .imagina__rejilla, .lista-foto, .etapa, .dos-col--foto { align-items: stretch; }
-  .imagina__rejilla > img.foto-hueco,
-  .lista-foto > img.foto-hueco,
-  .etapa > img.foto-hueco,
-  .dos-col--foto > img.foto-hueco { aspect-ratio: auto; height: 100%; min-height: 26rem; }
-}
